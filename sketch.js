@@ -54,7 +54,7 @@ void main() {
         return;
     }
 
-    float horiz_wobble = sin(vTexCoord.y * 10.0 + u_time * 1.5) * distortion_s;
+    float horiz_wobble = sin(vTexCoord.y * 1.0 + u_time * 0.5) * distortion_s;
     vec2 distorted_uv = vTexCoord + vec2(horiz_wobble, 0.0);
 
     vec3 source_color = texture2D(u_tex0, distorted_uv).rgb;
